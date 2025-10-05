@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+.slider-container {
+    position: relative;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.slider-wrapper .slider-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+
+.slider-wrapper .slider-item::before {
+    position: absolute;
+    content: "";
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    filter: grayscale(20%);
+    background-image: url(../images/img-1.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.slider-wrapper .slider-item:nth-child(2):before {
+    background-image: url(../images/img-2.jpg);
+}
+
+.slider-wrapper .slider-item:nth-child(3):before {
+    background-image: url(../images/img-3.jpg);
+}
+
+.slider-wrapper .slider-item:nth-child(4):before {
+    background-image: url(../images/img-4.jpg);
+}
+
+.slider-wrapper .slider-item:nth-child(5):before {
+    background-image: url(../images/img-5.jpg);
+}
+
+.slider-wrapper .slider-item .slider-content {
+    position: relative;
+    max-width: 1400px;
+    padding: 0 20px 10px;
+    width: 100%;
+    margin: 0 auto;
+    color: #fff;
+    z-index: 20;
+}
+
+.slider-wrapper .slider-item .slider-content > * {
+    max-width: 35%;
+}
+
+.slider-item .slider-content .slider-title {
+    margin-top: 5px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.slider-item .slider-content .slider-description {
+    margin-top: 25px;
+    line-height: 25px;
+}
+
+.slider-item .slider-content .slider-button {
+    display: block;
+    margin-top: 45px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    width: 250px;
+    padding: 13px 0;
+    letter-spacing: 1px;
+    text-align: center;
+    text-transform: uppercase;
+    transition: 0.5s ease;
+    text-decoration: none;
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+.slider-item .slider-content .slider-button:hover {
+    color: #000;
+    background: #fff;
+}
+
+.slider-container .slider-controls {
+    position: absolute;
+    bottom: 45px;
+    z-index: 20px;
+}
